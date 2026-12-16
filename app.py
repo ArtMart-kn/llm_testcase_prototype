@@ -11,7 +11,7 @@ from core.exporters import to_csv_bytes, to_gherkin, to_docx_bytes, to_xlsx_byte
 from evaluation.metrics import requirement_coverage, duplicate_candidates, extract_requirement_ids
 
 load_dotenv()
-st.set_page_config(page_title="Генератор тест-кейсів", page_icon="🧪", layout="wide")
+st.set_page_config(page_title="Генератор тест-кейсів", layout="wide")
 
 DEFAULT_SPEC = '''# Специфікація вебсайту «Цифрова кафедра»
 URL: https://dep-web-gamma.vercel.app/
